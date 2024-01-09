@@ -1,7 +1,7 @@
 ### Welcome to the Strangler Fig pattern wiki!
 
 
-Eveyone should be use this pattern in our real time any one of project design/ develop to modern app from legacy or old system.  
+Eveyone should be use this pattern in our real time scenario any one of project design / develop to modern app from legacy or old system.  
 
 
 ### What is mean by Fig pattern?
